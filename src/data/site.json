@@ -1,0 +1,39 @@
+{
+  "brand": {
+    "name": "AgroRoots Ecosystem",
+    "tagline": "Rooted in Soil. Growing for Tomorrow.",
+    "shortName": "AgroRoots",
+    "description": "A rural innovation ecosystem nurturing sustainable agriculture, dairy farming, organic production, and silk industries from the heartland of Maharashtra.",
+    "location": {
+      "village": "Jawalban",
+      "taluka": "Kaij",
+      "district": "Beed",
+      "state": "Maharashtra",
+      "full": "Jawalban, Kaij, Beed, Maharashtra"
+    },
+    "contact": {
+      "email": "contact@agroroots.in",
+      "phone": "+91 98765 43210",
+      "whatsapp": "+91 98765 43210"
+    },
+    "social": {
+      "instagram": "",
+      "facebook": "",
+      "youtube": ""
+    },
+    "established": "2018"
+  },
+  "seo": {
+    "title": "AgroRoots Ecosystem | Rural Innovation from Beed, Maharashtra",
+    "description": "A multi-domain rural business ecosystem — dairy, organic compost, silk production and future agro ventures. Rooted in Jawalban, Beed, Maharashtra.",
+    "keywords": ["agriculture", "dairy farm", "organic compost", "silk production", "rural business", "Maharashtra", "Beed", "agro ecosystem", "sustainable farming"]
+  },
+  "nav": [
+    { "label": "Home", "to": "/" },
+    { "label": "About", "to": "/about" },
+    { "label": "Our Verticals", "to": "/verticals" },
+    { "label": "Roadmap", "to": "/roadmap" },
+    { "label": "Gallery", "to": "/gallery" },
+    { "label": "Contact", "to": "/contact" }
+  ]
+}

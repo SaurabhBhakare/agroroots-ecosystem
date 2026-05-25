@@ -1,0 +1,82 @@
+[
+  {
+    "id": "dairy",
+    "name": "Dairy Farm",
+    "shortName": "Dairy",
+    "icon": "Milk",
+    "status": "active",
+    "statusLabel": "Active",
+    "tagline": "Pure milk from grass-fed cows in clean rural pastures.",
+    "description": "Our dairy operation focuses on natural, stress-free cattle management. We raise indigenous and crossbreed cows in open pastures, producing high-quality milk with no artificial hormones or additives. Clean practices and animal welfare are at the heart of our dairy culture.",
+    "highlights": [
+      "Indigenous breed cattle",
+      "Grass-fed, open pasture",
+      "No artificial hormones",
+      "Daily fresh milk production"
+    ],
+    "currentCapacity": "50+ cattle",
+    "futurePlan": "Expand to value-added products — ghee, curd, paneer and branded natural dairy.",
+    "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=800&q=80",
+    "color": "soil"
+  },
+  {
+    "id": "compost",
+    "name": "Organic Compost",
+    "shortName": "Compost",
+    "icon": "Sprout",
+    "status": "active",
+    "statusLabel": "Active",
+    "tagline": "Turning farm waste into life-giving organic fertiliser.",
+    "description": "We convert cattle waste, crop residue, and agricultural by-products into premium organic compost. Our process eliminates chemical inputs and supports circular farming — where every waste becomes a resource. Our compost supports healthy soil for farmers across the region.",
+    "highlights": [
+      "100% natural inputs",
+      "Certified organic process",
+      "Reduces chemical dependency",
+      "Supports local farmers"
+    ],
+    "currentCapacity": "2 tonnes/month",
+    "futurePlan": "Scale production, packaging and distribution to district-wide farmer network.",
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80",
+    "color": "leaf"
+  },
+  {
+    "id": "silk",
+    "name": "Silk Production",
+    "shortName": "Sericulture",
+    "icon": "Waves",
+    "status": "active",
+    "statusLabel": "Active",
+    "tagline": "Nurturing silkworms to create nature's finest textile.",
+    "description": "Sericulture is one of the oldest rural traditions we are reviving with modern knowledge. We cultivate mulberry trees, raise silkworms, and manage cocoon production with care. Our silk connects rural craftsmanship to premium markets while generating sustainable rural livelihoods.",
+    "highlights": [
+      "Mulberry cultivation on-farm",
+      "Traditional & modern techniques",
+      "Premium cocoon quality",
+      "Rural employment generation"
+    ],
+    "currentCapacity": "Seasonal production",
+    "futurePlan": "Expand silkworm rearing capacity, introduce bivoltine breeds for premium yield.",
+    "image": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=80",
+    "color": "gold"
+  },
+  {
+    "id": "silk-reeling",
+    "name": "Silk Reeling",
+    "shortName": "Reeling",
+    "icon": "Wind",
+    "status": "upcoming",
+    "statusLabel": "Upcoming",
+    "tagline": "From cocoon to thread — completing the silk value chain.",
+    "description": "Silk reeling is the next phase of our sericulture journey. Currently planned, this unit will process raw cocoons into reeled silk thread, adding significant value before the product reaches the market. By owning this step, we empower local producers and increase rural income directly.",
+    "highlights": [
+      "Vertical integration of silk chain",
+      "Reeling unit in planning phase",
+      "Local employment creation",
+      "Higher value capture for farmers"
+    ],
+    "currentCapacity": "Planning phase",
+    "futurePlan": "Establish reeling unit, integrate with handloom cooperatives and premium textile buyers.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    "color": "gold"
+  }
+]

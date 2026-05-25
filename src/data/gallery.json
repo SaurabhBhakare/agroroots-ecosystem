@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Morning Pastures",
+    "category": "dairy",
+    "url": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=600&q=75",
+    "width": 2,
+    "height": 1
+  },
+  {
+    "id": 2,
+    "title": "Organic Fields",
+    "category": "farm",
+    "url": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=75",
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": 3,
+    "title": "Compost Process",
+    "category": "compost",
+    "url": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=75",
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": 4,
+    "title": "Silkworm Cocoons",
+    "category": "silk",
+    "url": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&q=75",
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": 5,
+    "title": "Rural Landscapes",
+    "category": "farm",
+    "url": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600&q=75",
+    "width": 2,
+    "height": 1
+  },
+  {
+    "id": 6,
+    "title": "Green Mulberry",
+    "category": "silk",
+    "url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=75",
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": 7,
+    "title": "Farm Sunrise",
+    "category": "farm",
+    "url": "https://images.unsplash.com/photo-1560493676-04071c5f467b?w=600&q=75",
+    "width": 1,
+    "height": 1
+  },
+  {
+    "id": 8,
+    "title": "Natural Harvest",
+    "category": "farm",
+    "url": "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=600&q=75",
+    "width": 1,
+    "height": 1
+  }
+]

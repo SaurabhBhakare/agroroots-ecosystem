@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream font-sans text-bark antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 md:py-24;
+  }
+
+  .container-max {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-leaf text-cream-light px-6 py-3 rounded-full font-sans font-medium text-sm tracking-wide transition-all duration-300 hover:bg-leaf-dark hover:shadow-lg hover:-translate-y-0.5;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border-2 border-soil text-soil px-6 py-3 rounded-full font-sans font-medium text-sm tracking-wide transition-all duration-300 hover:bg-soil hover:text-cream-light hover:shadow-lg hover:-translate-y-0.5;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2 bg-gold text-cream-light px-6 py-3 rounded-full font-sans font-medium text-sm tracking-wide transition-all duration-300 hover:bg-gold-dark hover:shadow-lg hover:-translate-y-0.5;
+  }
+
+  .tag {
+    @apply inline-block text-xs font-sans font-medium tracking-widest uppercase px-3 py-1 rounded-full;
+  }
+
+  .section-label {
+    @apply text-leaf font-sans text-sm font-medium tracking-widest uppercase;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F4EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #8B5E3C;
+  border-radius: 3px;
+}
+
+/* Smooth image loading */
+img {
+  transition: opacity 0.3s ease;
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "phase-1",
+    "phase": "Phase 1",
+    "title": "Foundation & Core Operations",
+    "period": "2018 – 2022",
+    "status": "completed",
+    "description": "Established the core farming operations — dairy, initial compost production, and mulberry cultivation for sericulture. Built the foundational infrastructure and processes.",
+    "milestones": [
+      "Dairy farm setup with 30+ cattle",
+      "Compost production started",
+      "Mulberry plantation established",
+      "First silk cocoon harvest"
+    ]
+  },
+  {
+    "id": "phase-2",
+    "title": "Expansion & Optimisation",
+    "phase": "Phase 2",
+    "period": "2023 – 2025",
+    "status": "active",
+    "description": "Scaling dairy capacity, increasing compost output, expanding silk production, and preparing for the silk reeling unit. Establishing digital identity and brand.",
+    "milestones": [
+      "Dairy expanded to 50+ cattle",
+      "Compost output scaled to 2T/month",
+      "Silk production capacity increased",
+      "Digital platform launch (this website)"
+    ]
+  },
+  {
+    "id": "phase-3",
+    "title": "Value Chain Integration",
+    "phase": "Phase 3",
+    "period": "2026 – 2028",
+    "status": "planned",
+    "description": "Launch silk reeling unit, begin branded dairy product packaging, set up direct farmer sales channels, and establish regional distribution networks.",
+    "milestones": [
+      "Silk reeling unit operational",
+      "Branded ghee & dairy products",
+      "Farmer input supply program",
+      "Regional distribution partnerships"
+    ]
+  },
+  {
+    "id": "phase-4",
+    "title": "Rural Innovation Hub",
+    "phase": "Phase 4",
+    "period": "2029 – 2032",
+    "status": "planned",
+    "description": "Transform the ecosystem into a rural innovation hub — agro-tourism, farmer training center, cooperative network, and sustainable agro-processing industries.",
+    "milestones": [
+      "Agro-tourism and farm visits",
+      "Farmer training & knowledge center",
+      "Cooperative buying network",
+      "Export-ready silk products"
+    ]
+  },
+  {
+    "id": "phase-5",
+    "title": "Ecosystem Scale & Impact",
+    "phase": "Phase 5",
+    "period": "2032+",
+    "status": "vision",
+    "description": "A fully integrated rural ecosystem that generates sustainable livelihoods for 500+ rural families, drives innovation in agro-industry, and becomes a model for rural entrepreneurship in Maharashtra.",
+    "milestones": [
+      "500+ rural families supported",
+      "Pan-Maharashtra distribution",
+      "Model rural enterprise for Maharashtra",
+      "Institutional partnerships & investment"
+    ]
+  }
+]
