@@ -3,7 +3,7 @@
     "id": 1,
     "title": "Morning Pastures",
     "category": "dairy",
-    "url": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=600&q=75",
+    "url": "/agroroots-ecosystem/images/dairy-farm.jpg",
     "width": 2,
     "height": 1
   },
@@ -19,7 +19,7 @@
     "id": 3,
     "title": "Compost Process",
     "category": "compost",
-    "url": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=75",
+    "url": "/agroroots-ecosystem/images/organic-compost.jpg",
     "width": 1,
     "height": 1
   },
@@ -27,7 +27,7 @@
     "id": 4,
     "title": "Silkworm Cocoons",
     "category": "silk",
-    "url": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&q=75",
+    "url": "/agroroots-ecosystem/images/silk-farm.jpg",
     "width": 1,
     "height": 1
   },
@@ -43,7 +43,7 @@
     "id": 6,
     "title": "Green Mulberry",
     "category": "silk",
-    "url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=75",
+    "url": "/agroroots-ecosystem/images/silk-reeling.jpg",
     "width": 1,
     "height": 1
   },

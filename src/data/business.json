@@ -16,7 +16,7 @@
     ],
     "currentCapacity": "50+ cattle",
     "futurePlan": "Expand to value-added products — ghee, curd, paneer and branded natural dairy.",
-    "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=800&q=80",
+    "image": "/agroroots-ecosystem/images/dairy-farm.jpg",
     "color": "soil"
   },
   {
@@ -36,7 +36,7 @@
     ],
     "currentCapacity": "2 tonnes/month",
     "futurePlan": "Scale production, packaging and distribution to district-wide farmer network.",
-    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80",
+    "image": "/agroroots-ecosystem/images/organic-compost.jpg",
     "color": "leaf"
   },
   {
@@ -56,7 +56,7 @@
     ],
     "currentCapacity": "Seasonal production",
     "futurePlan": "Expand silkworm rearing capacity, introduce bivoltine breeds for premium yield.",
-    "image": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=80",
+    "image": "/agroroots-ecosystem/images/silk-farm.jpg",
     "color": "gold"
   },
   {
@@ -76,7 +76,7 @@
     ],
     "currentCapacity": "Planning phase",
     "futurePlan": "Establish reeling unit, integrate with handloom cooperatives and premium textile buyers.",
-    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    "image": "/agroroots-ecosystem/images/silk-reeling.jpg",
     "color": "gold"
   }
 ]
